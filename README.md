@@ -120,7 +120,7 @@ Pour déployer gratuitement :
 
 La PWA doit être servie depuis la racine du domaine.
 
-## Installer sur iPhone 12
+## Installer sur iPhone
 
 1. Ouvrir Safari sur l'iPhone.
 2. Entrer l'adresse HTTPS de Monarque Studio.
